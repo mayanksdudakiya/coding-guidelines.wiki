@@ -10,7 +10,7 @@
 6. Flexible
 
 ### What is SOLID?
-SOLID is a set of different principles. In simple, language its a set of guidelines not a rules. Its stands as below:
+SOLID is a set of different principles. In simple, language its a set of guidelines not a rules. So its not forcing to follow exactly, you can do it in your own way as you want. Its stands as below:
 1. S - Single Responsibility Principle (SRP)
 2. O - Open-Closed Principle (OCP)
 3. L - Liskov Substitution Principle (LSP)
